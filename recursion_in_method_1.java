@@ -1,6 +1,6 @@
 public class recursion_in_method_1 {
     static void main(int n){
-        if(n>5){
+        if(n>10){
             return;
     }
     System.out.println(n);

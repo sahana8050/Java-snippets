@@ -1,10 +1,10 @@
-public class student_class {
+public class student{  //class
     String name="sahana";
     int age=20;
     
 
 public static void main(String[] args){
-    student_class obj=new student_class();
+    student obj=new student(); //object 
 
    
     System.out.println(obj.name);

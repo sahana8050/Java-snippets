@@ -1,8 +1,10 @@
-public class constructor{ 
+public class constructor{  // class name 
 
     String name;
     int age;
     constructor()  // constructor name  should be same as class name 
+                    //We use a constructor to initialize an object automatically when it is created.
+                    // Instead of assigning values manually every time, the constructor does it for us.
     { 
          name= "sahana";
          age =20;

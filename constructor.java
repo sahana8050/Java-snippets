@@ -1,8 +1,8 @@
-public class constructor{
+public class constructor{ 
 
     String name;
     int age;
-    constructor()
+    constructor()  // constructor name  should be same as class name 
     { 
          name= "sahana";
          age =20;

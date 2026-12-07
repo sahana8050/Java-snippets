@@ -4,7 +4,7 @@ public class this_2 {
      this_2(String brand, int price){
         this.brand=brand;
         this.price=price;
-
+ 
      }
      void display(){
         System.out.println("Brand:"+brand);

@@ -4,7 +4,7 @@ public class swapping_numbers {
         int b=100;
        
         System.out.println("Before swapping: a="+a+" b="+b);
-        a=a^b;
+        a=a^b; //exclusive OR bitwise operation 
         b=a^b;
         a=a^b;
         System.out.println("After swapping: a="+a+" b="+b);

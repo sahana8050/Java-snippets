@@ -5,11 +5,11 @@ public class swapping_numbers {
        
         System.out.println("Before swapping: a="+a+" b="+b);
         a=a^b; //exclusive OR bitwise operation 
-        b=a^b;
+        b=a^b;  //without uising temparory variables 
         a=a^b;
         System.out.println("After swapping: a="+a+" b="+b);
 
-                         //without uising temparory variables 
+                        
 
         
     }

@@ -4,7 +4,7 @@ public class Conditional_statements {
         // major problems done are blue screen of death,Amazon ect.... .
         //early exit negative checking.
 
-    public static void main(String[] args){
+    public static void main(String[] args){  
 
         int number=10;
         if(number>=0){
